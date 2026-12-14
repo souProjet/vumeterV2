@@ -8,8 +8,15 @@ Le code et la CAO ont été pensés pour être **100 % modulaires** : tu peux r�
 
 ---
 
+## Démo vidéo
+
+[![Voir la fabrication et la démo sur Instagram](docs/assets/demo_video_preview.png)](https://www.instagram.com/p/Dg2fDRiOcHE/)
+
+---
+
 ## Sommaire
 
+- [Démo vidéo](#démo-vidéo)
 - [Architecture modulaire](#architecture-modulaire)
 - [Fonctionnalités clés](#fonctionnalités-clés)
 - [Structure du dépôt](#structure-du-dépôt)
