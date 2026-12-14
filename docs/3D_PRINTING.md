@@ -7,21 +7,25 @@ Toutes les pièces mécaniques et optiques du projet sont disponibles dans [`cad
 
 ---
 
-## 1. Le diffuseur PLA blanc (zéro point LED visible)
+## 1. Le diffuseur PLA blanc (simple paroi 0,8 mm, zéro point LED visible)
 
-Pour un ruban **60 LED/m** (pas inter-LED de `16,7 mm`, angle de cône `120°`), les cônes lumineux de deux LEDs voisines se chevauchent à partir d'environ **10 à 12 mm** de distance. En plaçant la face avant du diffuseur à **18 mm** des LEDs avec une paroi fine de **0,8 mm** en PLA blanc, on obtient un dégradé parfaitement homogène sans perdre la luminosité.
+Pour un ruban **60 LED/m** (pas inter-LED de `16,7 mm`, angle de cône `120°`), les cônes lumineux de deux LEDs voisines se chevauchent déjà complètement à partir de **12 à 18 mm** de distance.
 
-![Coupe technique du diffuseur](assets/schema_diffuseur_coupe.png)
+Après essais, la **version finale retenue est le profil rectangulaire en U à simple paroi de `0,8 mm` sans baffle interne (sans double couche)** :
+- La double couche (baffle interne) testée sur les premiers prototypes réduisait trop la luminosité.
+- En simple paroi `0,8 mm` à `18 mm` des LEDs, on garde **un maximum de luminosité** tout en obtenant un dégradé parfaitement homogène **sans aucun point LED visible**.
+
+![Coupe technique du diffuseur simple paroi 0,8 mm](assets/schema_diffuseur_coupe.png)
 
 ![Rendu 3D du diffuseur rectangulaire](assets/rendu_rectangulaire_3d.png)
 
-### Comparatif des 3 variantes STL incluses (`cad/stl/`)
+### Fichier STL recommandé (`cad/stl/`)
 
-| Fichier STL | Profil | Épaisseur face | Usage recommandé |
+| Fichier STL | Conception | Épaisseur paroi | Statut |
 | :--- | :--- | :---: | :--- |
-| **`diffuseur_rectangulaire_fin_08mm.stl`** ⭐ | Rectangulaire (U clipsé sur bois `40×10 mm`) | **0,8 mm** | **Recommandé** — luminosité maximale, zéro point LED visible |
-| `diffuseur_rectangulaire_80mm.stl` | Rectangulaire | 1,2 mm | Plus rigide, lumière plus douce (un peu plus atténuée) |
-| `diffuseur_echantillon_80mm.stl` | Convexe + baffle interne | 1,2 mm | Diffusion ultra-douce (forte atténuation lumineuse) |
+| **`diffuseur_rectangulaire_fin_08mm.stl`** ⭐ | Rectangulaire en U **simple paroi (sans double couche)**, emboîté sur bois `40×10 mm` | **0,8 mm** | **Version finale retenue** |
+| `diffuseur_rectangulaire_80mm.stl` | Rectangulaire simple paroi plus rigide | 1,2 mm | Alternative (lumière plus atténuée) |
+| `diffuseur_echantillon_80mm.stl` | Ancien prototype convexe avec double couche (baffle interne) | 1,2 mm | Archive prototype (non retenu — trop d'atténuation) |
 
 ### Réglages d'impression recommandés (Cura / PrusaSlicer)
 
