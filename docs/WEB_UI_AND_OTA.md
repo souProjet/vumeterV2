@@ -2,6 +2,8 @@
 
 Le firmware embarque une **interface web autonome** (sans internet requis, icônes SVG inline) accessible directement depuis ton téléphone ou ton PC sur le réseau local.
 
+![Aperçu de l'interface web embarquée](assets/webui_preview.png)
+
 ---
 
 ## 1. Accéder à l'interface web
@@ -29,21 +31,21 @@ Tu peux piloter le vu-mètre depuis n'importe quel script `curl`, raccourci iOS/
 
 - **Lire l'état complet (JSON)** :
   ```bash
-  curl http://vumeter.local/state
+  curl http://vumeter.local/api/status
   ```
-- **Modifier un paramètre** via `/set` (exemples) :
+- **Modifier un paramètre** via `/api/set` (exemples) :
   ```bash
   # Passer en profil Son, effet #2 (VU 4 colonnes), luminosité 140
-  curl "http://vumeter.local/set?profile=1&mode=2&bri=140"
+  curl "http://vumeter.local/api/set?profile=sound&mode=2&brightness=140"
 
   # Passer en profil Déco, effet #1 (Cheminée)
-  curl "http://vumeter.local/set?profile=0&ambient=1"
+  curl "http://vumeter.local/api/set?profile=normal&ambientMode=1"
 
   # Lancer le mode Démo (changement toutes les 5 s)
-  curl "http://vumeter.local/set?demo=1&dsec=5"
+  curl "http://vumeter.local/api/set?profile=demo&demoSec=5"
 
   # Activer le défilement automatique toutes les 45 s
-  curl "http://vumeter.local/set?auto=1&asec=45"
+  curl "http://vumeter.local/api/set?autoCycle=1&autoCycleSec=45"
   ```
 
 ---

@@ -17,6 +17,7 @@ Le code et la CAO ont été pensés pour être **100 % modulaires** : tu peux r�
 ## Sommaire
 
 - [Démo vidéo](#démo-vidéo)
+- [Interface web embarquée](#interface-web-embarquée)
 - [Architecture modulaire](#architecture-modulaire)
 - [Fonctionnalités clés](#fonctionnalités-clés)
 - [Structure du dépôt](#structure-du-dépôt)
@@ -25,6 +26,14 @@ Le code et la CAO ont été pensés pour être **100 % modulaires** : tu peux r�
 - [Catalogue des 32 effets](#catalogue-des-32-effets)
 - [Guides détaillés](#guides-détaillés)
 - [Licence](#licence)
+
+---
+
+## Interface web embarquée
+
+![Aperçu de l'interface web embarquée (onglets Son et Déco)](docs/assets/webui_preview.png)
+
+> Pilotage complet depuis mobile ou PC sur `http://vumeter.local/` — zéro dépendance externe, sauvegarde automatique en EEPROM et calibration micro en un clic. Voir [docs/WEB_UI_AND_OTA.md](docs/WEB_UI_AND_OTA.md).
 
 ---
 
@@ -102,6 +111,8 @@ vumeterV2/
 
 - **ESP32 DevKit** + **Ruban WS2815 (12V)** + **Micro MAX9814** + **Alim 12V** + **Convertisseur Buck 12V → 5V** pour l'ESP32.
 
+> Pour les quantités exactes, sections de câbles, visserie, filament PLA, outillage et budgets estimatifs, consulte la **[Liste complète des composants (`docs/BOM.md`)](docs/BOM.md)**.
+
 ---
 
 ## Démarrage rapide
@@ -167,6 +178,7 @@ Ouvre [`code/led_layout.h`](code/led_layout.h) pour vérifier ou modifier :
 
 | Guide | Contenu |
 | :--- | :--- |
+| [**Liste des composants (BOM)**](docs/BOM.md) | Composants détaillés, quantités, spécifications, quincaillerie, outillage et budgets |
 | [**Câblage & Alimentation**](docs/WIRING.md) | Schémas visuels NodeMCU (5V) & ESP32 WS2815 (12V), broches, masses communes et sécurité |
 | [**Adapter à ton projet**](docs/ADAPTATION.md) | Changer de carte, de ruban LED, de topologie (1D/2D/zigzag), de micro ou ajouter tes propres effets |
 | [**Impression 3D & Diffuseur**](docs/3D_PRINTING.md) | Pièces STL/FreeCAD, diffuseur PLA 0,8 mm sans points visibles, réglages Cura & script paramétrique |
