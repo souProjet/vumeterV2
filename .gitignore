@@ -1,0 +1,21 @@
+# Identifiants Wi-Fi / OTA personnels (ne jamais commiter !)
+**/wifi_config.h
+
+# Fichiers G-code spécifiques à une imprimante & sauvegardes FreeCAD
+cad/gcode/
+*.gcode
+*.FCStd1
+
+# Builds Arduino / PlatformIO / éditeurs
+build/
+.pio/
+**/.vscode/
+*.bin
+*.elf
+*.map
+
+# Python & système
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+<!-- Contenu du fichier webpage.html -->
+<html>
+  <h
+  <body>
+    <h2>Sélectionnez une option :</h2>
+    <select id='mySelect'>
+      <option value='option1'>Option 1</option>
+      <option value='option2'>Option 2</option>
+      <option value='option3'>Option 3</option>
+    </select>
+    <p id='selectedOption'>L'option sélectionnée est : </p>
+    <script>
+      var selectElement = document.getElementById('mySelect');
+      selectElement.addEventListener('change', function() {
+        var selectedValue = selectElement.value;
+        var selectedOptionElement = document.getElementById('selectedOption');
+        selectedOptionElement.textContent = 'L\\'option sélectionnée est : ' + selectedValue;
+      });
+    </script>
+  </body>
+</html>
